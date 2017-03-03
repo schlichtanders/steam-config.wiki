@@ -3,7 +3,7 @@ Welcome to the steam-config wiki!
 
 # Trine 2
 
-in ``.frozenbytes/trine2/UserBinds`` in all wizards, thiefs and warriors .txt config files, invert the axis 4,5,6 of the controller by adding the respective three lines as follows:
+in ``.frozenbytes/trine2/UserBinds`` in all wizards, thiefs and warriors .txt config files, invert the axis 4,5,6 of the controller by adding the respective three lines as follows [[see also here](http://forums.steampowered.com/forums/showthread.php?t=2287549)]:
 
 ```
 Inside the folder User Binds change the wizard and GUI binds (1st and 4th)
